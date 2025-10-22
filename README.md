@@ -10,6 +10,8 @@ The pipeline extracts raw JSON logs, transforms them into a clean schema, aggreg
 - **Activeness**: % active days in a month.
 - **EngagementType**: Low / Normal / High engagement, based on total watch duration.
 
+- Link souce: https://mega.nz/folder/DJMCTCbJ#LmlRdjTBGUOWuNuXoxxhcg
+
 ---
 
 ## 📂 Project Structure
