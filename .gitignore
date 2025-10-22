@@ -1,0 +1,27 @@
+
+#Ignore all files inside daily and monthly, but keep the folders
+data-output/daily/*
+data-output/monthly/*
+
+# Keep the folders themselves
+!data-output/daily/.gitkeep
+!data-output/monthly/.gitkeep
+
+
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore all JSON data files
+json/Filejson/*.json
+
+# Keep only sample JSON files
+
+# Optional: keep folder itself
+!json/Filejson/.gitkeep
+
+.vscode/
+.vscode/*.json
